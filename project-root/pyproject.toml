@@ -37,7 +37,7 @@ dependencies = [
     "orjson>=3.10,<4.0",
 
     "PyJWT>=2.8,<3.0",
-    "sentry-sdk>=2.0,<3.0",
+    "sentry-sdk>=2.0,<4.0",
 
     "aiogram>=3.6,<3.32",
 
