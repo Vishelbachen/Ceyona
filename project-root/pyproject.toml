@@ -44,7 +44,7 @@ dependencies = [
     "python-dotenv>=1.1,<2.0",
 
     "lingua-language-detector>=2.0,<3.0",
-    "Pillow>=10.0,<13.0",
+    "Pillow>=10.0,<14.0",
 ]
 
 [project.optional-dependencies]
